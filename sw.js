@@ -1,4 +1,4 @@
-const CACHE='yaz3d-pwa-v8';
+const CACHE='yaz3d-pwa-v9';
 const CORE=['./','./index.html','./styles.css','./app.js','./manifest.json','./catalog.json','./assets/icon.svg','./assets/YAZ-3D_logo.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key))))));

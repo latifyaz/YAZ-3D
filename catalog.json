@@ -7,64 +7,37 @@
       "caption": "Masaüstüne küçük bir renk.",
       "description": "Clipper çakmaklık, günlük eşyalara düzenli ve eğlenceli bir yer açar. Yumuşak hatları ve dengeli formuyla çalışma masasına karakter katar.\n\nDayanıklı PLA filament ile atölyemizde üretilir. Çakmak dahil değildir.",
       "images": [
-        "images/pocket-lighter-1.png"
+        "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
       ]
     },
     {
       "id": "loop-keychain",
-      "name": "Anahtarlık",
+      "name": "Loop Anahtarlık",
       "category": "Anahtarlık",
       "caption": "Yanında taşı, iz bırak.",
       "description": "Avucuna oturan dairesel formuyla Loop, anahtarlarını bulmayı kolaylaştırır. Hafif yapısı ve sade çizgileri her gün yanında taşımak için tasarlandı.\n\nAtölye üretimidir. Renk seçenekleri için bize yazabilirsin.",
       "images": [
-        "images/loop-keychain-1.png"
+        "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85"
       ]
     },
     {
       "id": "arc-stand",
-      "name": "Ayarlanabilir Telefon Standı",
-      "category": "telefon standı",
+      "name": "Arc Telefon Standı",
+      "category": "Masaüstü",
       "caption": "Kendine iyi bir açı bul.",
-      "description": "Arc, video görüşmelerinde ve masada çalışırken telefonuna rahat bir açı kazandırır. Minimal kavisli yapısı yer kaplamadan işini görür.\n\nTelefon dahil değildir. Cihaz ölçülerine göre siparişte not bırakabilirsin.",
+      "description": "Arc, video görüşmelerinde ve masada çalışırken telefonuna rahat bir açı kazandırır. Minimal kavisli yapısı yer kaplamadan işini görür.\n\nTelefon dahil değildir. Cihaz ölçülerine göre siparişinde not bırakabilirsin.",
       "images": [
-        "images/arc-stand-1.png"
-      ]
-    },
-    {
-      "id": "product-ef8cdad1-4a9e-4b9f-a5d9-7a0affd594a8",
-      "name": "çakmaklık",
-      "category": "Çakmak Kılıfı",
-      "caption": "sarı",
-      "description": "",
-      "images": [
-        "images/product-ef8cdad1-4a9e-4b9f-a5d9-7a0affd594a8-1.png"
-      ]
-    },
-    {
-      "id": "product-b830f177-69a7-4f9c-b4de-ddb33ecc0dd1",
-      "name": "deneme",
-      "category": "Anahtarlık",
-      "caption": "123",
-      "description": "456",
-      "images": [
-        "images/product-b830f177-69a7-4f9c-b4de-ddb33ecc0dd1-1.webp"
-      ]
-    },
-    {
-      "id": "product-86910774-01df-4af1-812c-b7db9e6df3e9",
-      "name": "Çamtada Keklik",
-      "category": "keklik",
-      "caption": "keklik",
-      "description": "çantada keklik",
-      "images": [
-        "images/product-86910774-01df-4af1-812c-b7db9e6df3e9-1.jpg"
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
+        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85"
       ]
     }
   ],
   "categories": [
-    "Çakmak Kılıfı",
-    "Anahtarlık",
-    "telefon standı",
-    "keklik"
+    "?akmak K?l?f?",
+    "Anahtarl?k",
+    "Masa?st?",
+    "?zel Tasar?m"
   ]
 }
